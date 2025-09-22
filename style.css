@@ -1,0 +1,89 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    background: #cdb6eb;
+    display: grid;
+    place-content: center;
+}
+.container{
+    width: 300px;
+    padding: 20px 30px;
+    background: rgb(233, 230, 239);
+    border-radius: 10px;
+    box-shadow: 0 0 5px transparent;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 12px;
+}
+.container h2{
+    font-size: 2.5em;
+    font-weight: 510;
+    color: #1c1b1b;
+}
+.container .input-info{
+    width: 100%;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    gap: 8px;
+    flex-direction: column;
+}
+.container .input-info label{
+    font-size: 0.9em;
+    font-weight: 510;
+    color: rgb(75, 73, 73);
+}
+.container .input-info input{
+    padding: 8px 10px;
+    width: 239px;
+    border-radius: 5px;
+    outline: none;
+    background: rgba(111, 111, 111, 0.629);
+    border: 2px solid grey;
+    font-size: 1.2em;
+    color: black;
+    font-weight: 510;
+    text-align: center;
+}
+.container .action-container{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px 0;
+}
+.container .action-container button{
+    padding: 8px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all ease-in 0.3s;
+    outline: none;
+    font-weight: 510;
+}
+#start-btn{
+    background: blue;
+    color: white;
+    border: 2px solid blue;
+}
+#reset-btn{
+    background: crimson;
+    color: white;
+    border: 2px solid crimson;
+}
+.container .action-container button:active{
+    scale: 0.8;
+}
+.container p{
+    font-size: 0.89em;
+    color: rgb(75, 73, 73);
+    font-weight: 510;
+}
